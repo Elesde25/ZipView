@@ -1,6 +1,6 @@
 # ZipView
 
-ZipView turns a website ZIP into a working local preview on Ubuntu. It finds the website inside the archive, extracts a working copy, and starts a local server. You can watch build and server logs in the app and open the preview in your browser.
+ZipView turns a website ZIP into a working local preview on Ubuntu. It finds the website inside the archive, extracts a working copy, and starts a local server. You can watch build and server logs in the app and open the preview in your browser. Essentially Netlify but free and local.
 
 ## Download and install
 
